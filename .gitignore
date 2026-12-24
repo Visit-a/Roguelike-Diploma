@@ -1,0 +1,12 @@
+.vs/
+**/x64/
+**/x86/
+*.vcxproj.filters
+*.vcxproj.user
+
+/dist/
+/build/
+*.log
+
+# Do not publish standalone executables or game build outputs
+*.exe
